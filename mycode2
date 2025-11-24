@@ -1,0 +1,9 @@
+anarchy-utils/
+│
+├─ README.md
+├─ coords.json
+├─ main.py
+└─ utils/
+    ├─ coords.py
+    ├─ stash.py
+    └─ loot.py
